@@ -1,0 +1,106 @@
+route_id,route_short_name,route_long_name,prob_high_risk,predicted_high_risk,risk_category
+1,1,Fashion Valley - La Mesa,0.9210296434846252,1,High
+2,2,Downtown San Diego - 30th & Adams,0.9969298917577749,1,High
+3,3,UCSD Hospital - Euclid Transit Center,0.9963593208637715,1,High
+4,4,12th & Imperial Trolley - Lomita Village,0.8098555406235171,1,High
+5,5,Downtown San Diego - Euclid Transit Center,0.9257911888094453,1,High
+6,6,North Park - Fashion Valley,0.7769134390562138,1,High
+7,7,Downtown San Diego - University/College,0.98913759654995,1,High
+8,8,Old Town - Balboa Av TC,0.7525451214921867,1,High
+9,9,Old Town - Jewell & Garnet,0.1861252222780662,0,Low
+10,10,Old Town - University/College,0.9548554480563337,1,High
+11,11,SDSU - Downtown San Diego,0.9768499539823334,1,High
+12,12,12th & Imperial - Skyline Hills,0.7408058630891026,1,High
+13,13,Kaiser Hospital  - 24th St Transit Center,0.639842160179121,1,Medium
+14,14,Grantville Trolley  -  Baltimore & Lake Murray,0.16240382438454934,0,Low
+18,18,Grantville Trlly via Camino del Rio,0.07189358309976647,0,Low
+20,20,Downtown - Rancho Bernardo Transit Station,0.556480515718676,1,Medium
+25,25,Fashion Valley - Kearny Mesa TC,0.09224073640833957,0,Low
+27,27,Pacific Beach - Kearny Mesa Transit Center,0.3330190550284785,0,Medium
+28,28,Old Town T.C. - Shelter Island,0.1991590080907891,0,Low
+30,30,Old Town  - UTC via Pacific Beach,0.9136581638813631,1,High
+31,31,UTC - Mira Mesa,0.11081357192357526,0,Low
+35,35,Ocean Beach - Old Town,0.1879279899652791,0,Low
+41,41,Fashion Valley -  UCSD,0.3322140656318608,0,Medium
+43,43,Balboa Av TC - Kearny Mesa,0.16194005463223685,0,Low
+44,44,Old Town - Kearny Mesa,0.360296463723873,0,Medium
+60,60,Euclid Av Transit Center - UTC  via Convoy,0.057101870759352684,0,Low
+83,83,Downtown San Diego - Old Town,0.4718469060598523,0,Medium
+84,84,Point Loma Shuttle,0.07102358725349353,0,Low
+88,88,Old Town - Hotel Circle,0.045144929480383365,0,Low
+105,105,Old Town - University City,0.40840669028057025,0,Medium
+110,110,Mira Mesa - Downtown via Hwy 163,0.9358135685361981,1,High
+115,115,El Cajon T.C. - SDSU T.C.,0.1674349711009435,0,Low
+120,120,Downtown San Diego - Kearny Mesa Transit Center,0.934450179463874,1,High
+201,201,Super Loop - Counterclockwise,0.06985218125511967,0,Low
+202,202,Super Loop - Clockwise,0.09398976360831993,0,Low
+204,204,Super Loop - Judicial Dr.,0.040194819800997254,0,Low
+215,215,Mid-City Rapid,0.9988446467536743,1,High
+225,225,Downtown - Otay Mesa TC,0.993389297440664,1,High
+227,227,Imperial Beach - Otay Mesa TC,0.07775746456064486,0,Low
+235,235,Downtown - Escondido Transit Center,0.9929008094241404,1,High
+237,237,Miramar College Transit Station - UCSD,0.11428665434354382,0,Low
+280,280,Escondido Transit Center - Downtown,0.9999310685622345,1,High
+290,290,Rancho Bernardo Station - Downtown,0.9998982008430551,1,High
+701,701,H St Transit Center - Palomar St TC via Hilltop Dr,0.12859186018328297,0,Low
+704,704,E St Transit Center - Palomar Transit Center,0.26896487566530325,0,Low
+705,705,E St Transit Center - Plaza Bonita,0.05083949588523629,0,Low
+707,707,Otay Ranch Town Center - Southwestern College,0.033525069765460234,0,Low
+709,709,H St Transit Center - Otay Ranch Town Center,0.08974539212921806,0,Low
+712,712,Palomar Transit Center - Southwestern College,0.10595360786590058,0,Low
+815,815,El Cajon Transit Center - East Main St,0.036518689759576256,0,Low
+816,816,El Cajon TC - Cuyamaca College,0.04022202688797801,0,Low
+832,832,Santee Center - NE Santee Loop Clockwise,0.01634580541415927,0,Low
+833,833,Santee Center - Parkway Plaza,0.04594503609350845,0,Low
+834,834,West Santee Loop,0.009711251942930824,0,Low
+838,838,East County Square - Viejas,0.1285639058353929,0,Low
+848,848,El Cajon - Lakeside,0.08893838268753501,0,Low
+851,851,Spring Valley - La Mesa,0.03470750188840913,0,Low
+852,852,University & 54th - Grossmont Transit Ctr,0.18060506676994745,0,Low
+854,854,Grossmont Transit Ctr -- Grossmont College,0.02358030134106261,0,Low
+855,855,Rancho San Diego - La Mesa,0.055463778656470064,0,Low
+856,856,SDSU - Cuyamaca College,0.32230449030921643,0,Low
+864,864,El Cajon - East County Sq,0.04950897347803012,0,Low
+872,872,El Cajon Shuttle Loop Counterclockwise,0.011008597178777706,0,Low
+874,874,El Cajon Eastside Shuttle Clockwise,0.021922198381057658,0,Low
+875,875,El Cajon Eastside Shuttle Counterclockwise,0.03483697641184658,0,Low
+888,888,Jacumba - El Cajon,0.28608322020999577,0,Low
+891,891,Borrego - El Cajon via Shelter Valley,0.06427872691256795,0,Low
+892,892,Borrego - El Cajon via Ranchita/Lake Henshaw,0.05866316543504143,0,Low
+894,894,Morena/Campo - El Cajon,0.030749992501705792,0,Low
+901,901,Iris Transit Center - Downtown,0.8931166241890388,1,High
+904,904,Coronado Shuttle,0.021026774186931912,0,Low
+905,905,Iris Transit Center - Otay Mesa Transit Center,0.008578485134818688,0,Low
+906,906,Iris Transit Center - San Ysidro Clockwise,0.1071701545229408,0,Low
+907,907,Iris Transit Center - San Ysidro Counterclockwise,0.12362478715339,0,Low
+909,909,Otay Mesa Transit Center - SWC at Otay Mesa,0.004936955897806205,0,Low
+910,910,Downtown - San Ysidro (OWL Service),0.9996288454071347,1,High
+916,916,Oak Park-Emerald Hills Loop CW,0.1028596621628577,0,Low
+917,917,Oak Park-Emerald Hills Loop CCW,0.08916917020386245,0,Low
+921,921,UTC - Miramar College Transit Station,0.4015449798747236,0,Medium
+923,923,Downtown to Point Loma,0.8460882103306643,1,High
+928,928,Fashion Valley - Kearny Mesa,0.13001738096229012,0,Low
+929,929,12th & Imperial - Iris Transit Center,0.7655291906934445,1,High
+932,932,Iris Transit Center - 8th St. Transit Center,0.2598797925465954,0,Low
+933,933,Iris TC Loop - Imperial Beach Counterclock,0.20518918946456333,0,Low
+934,934,Iris TC Loop - Imperial Beach Clockwise,0.20707782160866364,0,Low
+936,936,Spring Valley - SDSU,0.199190847326123,0,Low
+944,944,Sabre Springs Station - Poway,0.056669905511168725,0,Low
+945,945,Rancho Bernardo Station - Poway,0.4413989631939723,0,Medium
+955,955,National City - San Diego State University,0.6212098308938161,1,Medium
+961,961,24th St Transit Center - Encanto Trolley,0.22657347228691116,0,Low
+962,962,8th St Transit Center - Spring Valley,0.08775859805123773,0,Low
+963,963,8th St Transit Center - Paradise Hills,0.029636380244539788,0,Low
+964,964,Mira Mesa - Alliant University via MCTS,0.1037966488396174,0,Low
+965,965,City Heights Shuttle,0.102605822060685,0,Low
+967,967,24th St Transit Center - Division & Ava,0.030568585419734323,0,Low
+968,968,8th St Transit Center - Plaza Bonita,0.02474803769553818,0,Low
+985,985,UCSD Central Campus Station - Torrey Pines,0.021899749796182665,0,Low
+992,992,Airport/Downtown Shuttle,0.9642894721657692,1,High
+510,Blue,San Ysidro - UTC,0.9846529985055211,1,High
+535,Copper,Santee - El Cajon,0.024412777847181537,0,Low
+530,Green,El Cajon - 12th & Imperial,0.701598349015874,1,High
+520,Orange,El Cajon - Courthouse,0.9884316893287735,1,High
+550,Silver,Downtown Loop,0.9999999999927973,1,High
+COR,,Coronado Ferry,0.0234580452896853,0,Low
+AIR,,Old Town to Airport Shuttle,0.01293982160011497,0,Low
